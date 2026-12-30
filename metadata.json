@@ -1,0 +1,6 @@
+{
+  "name": "Retrô Sigma",
+  "description": "Web rádio Retrô Sigma ao vivo com borda neon reativa à música e acesso rápido ao WhatsApp, Instagram e Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
